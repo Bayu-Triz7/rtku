@@ -1,0 +1,47 @@
+0000000000000000000000000000000000000000 6cebfc37022303ae8977f7ab04bffcb5939421d0 unknown <bayu.trizakti98@gmail.com> 1697100366 +0700	commit (initial): Initial commit
+6cebfc37022303ae8977f7ab04bffcb5939421d0 0bfa76f29aec87d74dda12cbcc5ffe3f31b2bf74 unknown <bayu.trizakti98@gmail.com> 1697191210 +0700	commit: menambahkan List Tagihan detail dan List Tagihan Per Warga
+0bfa76f29aec87d74dda12cbcc5ffe3f31b2bf74 20ed5b7c00e80abcead4d65b2e6ef62ac0a54d4a unknown <bayu.trizakti98@gmail.com> 1697532505 +0700	commit: tagihan dan tagihan detail, deposito
+20ed5b7c00e80abcead4d65b2e6ef62ac0a54d4a c060ae514a0592a1d5d3665f15830aef55a7453f unknown <bayu.trizakti98@gmail.com> 1697623282 +0700	commit: merubah sistem alur tagihan
+c060ae514a0592a1d5d3665f15830aef55a7453f b800c2020aaafc28198a67091e56db651acf6ca5 unknown <bayu.trizakti98@gmail.com> 1697728508 +0700	commit: fixing Bill Type, Bill, Cash
+b800c2020aaafc28198a67091e56db651acf6ca5 bf2c0ee9896e0c73252730e44d5f08a7f0194dd0 unknown <bayu.trizakti98@gmail.com> 1697788872 +0700	commit: fixing Tagihan
+bf2c0ee9896e0c73252730e44d5f08a7f0194dd0 234f38758eca25c7dee1c3c71e05d9f8aff76d33 unknown <bayu.trizakti98@gmail.com> 1697796093 +0700	commit: kas detail
+234f38758eca25c7dee1c3c71e05d9f8aff76d33 493162040b6880a3b84d9479f0264e9ea0e6b9ba unknown <bayu.trizakti98@gmail.com> 1698055359 +0700	commit: fix bill dan cash
+493162040b6880a3b84d9479f0264e9ea0e6b9ba 63daf40fa5d2c7ae4d6c5472e94055e44643398a unknown <bayu.trizakti98@gmail.com> 1698139761 +0700	commit: kas, data warga
+63daf40fa5d2c7ae4d6c5472e94055e44643398a e3aa2d953e8422e38e5f0d983a61f1dc652ffe74 unknown <bayu.trizakti98@gmail.com> 1698225353 +0700	commit: Fix Folk & Bill
+e3aa2d953e8422e38e5f0d983a61f1dc652ffe74 9c818e42577f2d2eccce33e81858e98ce2e642fb unknown <bayu.trizakti98@gmail.com> 1698226931 +0700	commit: fix nominal salah
+9c818e42577f2d2eccce33e81858e98ce2e642fb 6b4913e62f9dc361f49571e00469739434664003 unknown <bayu.trizakti98@gmail.com> 1698303511 +0700	commit: share media social & atur role di menu User dan area setting
+6b4913e62f9dc361f49571e00469739434664003 87364f68be8469a8417415e7978a93be2738f996 unknown <bayu.trizakti98@gmail.com> 1698313189 +0700	commit: halaman dashboard
+87364f68be8469a8417415e7978a93be2738f996 7c29e5559b5aea4fa2d7af3eb2560375c34671da unknown <bayu.trizakti98@gmail.com> 1698314338 +0700	commit: halaman dashboard
+7c29e5559b5aea4fa2d7af3eb2560375c34671da 89ebf9361d08591ddb986029ab162c246ae27bdc unknown <bayu.trizakti98@gmail.com> 1698314418 +0700	commit: halaman dashboard
+89ebf9361d08591ddb986029ab162c246ae27bdc 2b095a4b1871bc889c8f0e27137a327903ca9c68 unknown <bayu.trizakti98@gmail.com> 1698374974 +0700	commit: fix form
+2b095a4b1871bc889c8f0e27137a327903ca9c68 7ff047d40a0c7e14155b785337283d2174aae1a6 unknown <bayu.trizakti98@gmail.com> 1698377202 +0700	commit: fix form dan dashboard
+7ff047d40a0c7e14155b785337283d2174aae1a6 95216f6c1350341585b3d4bd15635c16b9d2e440 unknown <bayu.trizakti98@gmail.com> 1698992821 +0700	commit: folks by kk number
+95216f6c1350341585b3d4bd15635c16b9d2e440 65a7f236e9f912835cca7ad1efd87c3ad5f19f8a unknown <bayu.trizakti98@gmail.com> 1698992932 +0700	pull: Fast-forward
+65a7f236e9f912835cca7ad1efd87c3ad5f19f8a 53b0d213f21dcd515fcedc4ca91563244e528a48 unknown <bayu.trizakti98@gmail.com> 1699350615 +0700	commit: make API home, auth, profile, report
+53b0d213f21dcd515fcedc4ca91563244e528a48 0a9ab3d7cd527b6638d14b7bd490f343c65a6066 unknown <bayu.trizakti98@gmail.com> 1699350701 +0700	pull: Fast-forward
+0a9ab3d7cd527b6638d14b7bd490f343c65a6066 f086a55cf5a26a1d235cb4c4d2668d0e89bbd4d8 unknown <bayu.trizakti98@gmail.com> 1699415376 +0700	pull: Fast-forward
+f086a55cf5a26a1d235cb4c4d2668d0e89bbd4d8 268a47197ef19543560a8861a48894677adb9af3 unknown <bayu.trizakti98@gmail.com> 1699415435 +0700	commit: fix form folks
+268a47197ef19543560a8861a48894677adb9af3 5e0691b744729ade791fdb8aedb889eb3f290f0a unknown <bayu.trizakti98@gmail.com> 1699774239 +0700	commit: avatar, bug list warga tidak ikut tagihan, login
+5e0691b744729ade791fdb8aedb889eb3f290f0a e472f0477139c17f1db90a53e26ebb96f91a50e9 unknown <bayu.trizakti98@gmail.com> 1699869902 +0700	commit: fix bill
+e472f0477139c17f1db90a53e26ebb96f91a50e9 5610884a84321ce3fa8a34c9715a2ce8f03e289a unknown <bayu.trizakti98@gmail.com> 1699931736 +0700	commit: fix API
+5610884a84321ce3fa8a34c9715a2ce8f03e289a de4f35b479d3d09c236227388483f8357c68ab3f unknown <bayu.trizakti98@gmail.com> 1699945846 +0700	commit: add API search folks
+de4f35b479d3d09c236227388483f8357c68ab3f 73eb918f65069d21e20f8f43716d343387ec5732 unknown <bayu.trizakti98@gmail.com> 1699946762 +0700	commit: add API list folks
+73eb918f65069d21e20f8f43716d343387ec5732 2fd632b837c82d78b095cf054bd34d3d4066560c unknown <bayu.trizakti98@gmail.com> 1699948563 +0700	commit: fix API search folks
+2fd632b837c82d78b095cf054bd34d3d4066560c 5dc7374f03875c83c99546ac7dd39a196b84e393 unknown <bayu.trizakti98@gmail.com> 1699953839 +0700	commit: fix API search folks
+5dc7374f03875c83c99546ac7dd39a196b84e393 632dc2533e1347ee8d338b004a6e97fc48e291d6 unknown <bayu.trizakti98@gmail.com> 1699956136 +0700	commit: fix payment close bill
+632dc2533e1347ee8d338b004a6e97fc48e291d6 9e94ea32edc7cfc043c0d28ca43cb1469d14e474 unknown <bayu.trizakti98@gmail.com> 1700031583 +0700	commit: fix API bill
+9e94ea32edc7cfc043c0d28ca43cb1469d14e474 deb45db8ec2312568ef2a084b296be0efc059c00 unknown <bayu.trizakti98@gmail.com> 1700032765 +0700	commit: API avatar
+deb45db8ec2312568ef2a084b296be0efc059c00 0b99c85476871994831dcf2d53002be71472feae unknown <bayu.trizakti98@gmail.com> 1700041929 +0700	commit: fix bill, dashboard, folks, make API Information
+0b99c85476871994831dcf2d53002be71472feae aa252c92a6f88ab02b8ba9733d467767ad798803 unknown <bayu.trizakti98@gmail.com> 1700105381 +0700	commit: fix message response dan otp
+aa252c92a6f88ab02b8ba9733d467767ad798803 9c40400bb52fab6bb39095e0b0f2a32c9d5aba09 unknown <bayu.trizakti98@gmail.com> 1700126170 +0700	commit: fix API financial detail
+9c40400bb52fab6bb39095e0b0f2a32c9d5aba09 f1b22c471b6db03893498fb3d31ba11b884d8a9a unknown <bayu.trizakti98@gmail.com> 1700448458 +0700	commit: fix API update data profile dan family
+f1b22c471b6db03893498fb3d31ba11b884d8a9a 253c0660afd521513408d26323d23925ade2118e unknown <bayu.trizakti98@gmail.com> 1700730169 +0700	commit: API login
+253c0660afd521513408d26323d23925ade2118e 3238492d3a038c9e7ee8732805ebdd4f9dddfca2 unknown <bayu.trizakti98@gmail.com> 1700730997 +0700	commit: adding set password
+3238492d3a038c9e7ee8732805ebdd4f9dddfca2 2a89a611dcefc0e92531ce20dac712ff1ffa5c20 unknown <bayu.trizakti98@gmail.com> 1700820366 +0700	commit: form folk
+2a89a611dcefc0e92531ce20dac712ff1ffa5c20 ba64666e37bb81800e83b5849e576aaed12408e3 unknown <bayu.trizakti98@gmail.com> 1701054298 +0700	commit: login dan orderby name data warga
+ba64666e37bb81800e83b5849e576aaed12408e3 99a91fbd6a08230b12b19ce189d68cca304962e9 unknown <bayu.trizakti98@gmail.com> 1701058322 +0700	commit: fix form scrool
+99a91fbd6a08230b12b19ce189d68cca304962e9 f4577bdf08b729666fe034d52642cab0c364a14d unknown <bayu.trizakti98@gmail.com> 1702892356 +0700	commit: fix API bill list dan activity log
+f4577bdf08b729666fe034d52642cab0c364a14d 2a9db1c9f24ca65c3d9a4bde4660cae331ecf4e9 unknown <bayu.trizakti98@gmail.com> 1703226471 +0700	commit: fix share whatsapp
+2a9db1c9f24ca65c3d9a4bde4660cae331ecf4e9 356ad161797f9f5f1a90c96b329799d5ae91f115 unknown <bayu.trizakti98@gmail.com> 1705561270 +0700	commit: add sisa saldo di folk, dan ubah setor tagihan
+356ad161797f9f5f1a90c96b329799d5ae91f115 a6bb2482a9d56e35744bb47c0106f1b0fb4bc799 unknown <bayu.trizakti98@gmail.com> 1706256501 +0700	commit: fix api bill detail
+a6bb2482a9d56e35744bb47c0106f1b0fb4bc799 5208a82df031a8ea180310e4667a57c94d7be28b unknown <bayu.trizakti98@gmail.com> 1708915124 +0700	pull: Fast-forward

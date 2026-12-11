@@ -1,0 +1,887 @@
+[
+  {
+    "id": 3374011001,
+    "district_id": "337401",
+    "name": "Miroto"
+  },
+  {
+    "id": 3374011002,
+    "district_id": "337401",
+    "name": "Brumbungan"
+  },
+  {
+    "id": 3374011003,
+    "district_id": "337401",
+    "name": "Jagalan"
+  },
+  {
+    "id": 3374011004,
+    "district_id": "337401",
+    "name": "Kranggan"
+  },
+  {
+    "id": 3374011005,
+    "district_id": "337401",
+    "name": "Gabahan"
+  },
+  {
+    "id": 3374011006,
+    "district_id": "337401",
+    "name": "Kembangsari"
+  },
+  {
+    "id": 3374011007,
+    "district_id": "337401",
+    "name": "Sekayu"
+  },
+  {
+    "id": 3374011008,
+    "district_id": "337401",
+    "name": "Pandansari"
+  },
+  {
+    "id": 3374011009,
+    "district_id": "337401",
+    "name": "Bangunharjo"
+  },
+  {
+    "id": 3374011010,
+    "district_id": "337401",
+    "name": "Kauman"
+  },
+  {
+    "id": 3374011011,
+    "district_id": "337401",
+    "name": "Purwodinatan"
+  },
+  {
+    "id": 3374011012,
+    "district_id": "337401",
+    "name": "Karang Kidul"
+  },
+  {
+    "id": 3374011013,
+    "district_id": "337401",
+    "name": "Pekunden"
+  },
+  {
+    "id": 3374011014,
+    "district_id": "337401",
+    "name": "Pindrikan Kidul"
+  },
+  {
+    "id": 3374011015,
+    "district_id": "337401",
+    "name": "Pindrikan Lor"
+  },
+  {
+    "id": 3374021001,
+    "district_id": "337402",
+    "name": "Bandarharjo"
+  },
+  {
+    "id": 3374021002,
+    "district_id": "337402",
+    "name": "Bulu Lor"
+  },
+  {
+    "id": 3374021003,
+    "district_id": "337402",
+    "name": "Plombokan"
+  },
+  {
+    "id": 3374021004,
+    "district_id": "337402",
+    "name": "Purwosari"
+  },
+  {
+    "id": 3374021005,
+    "district_id": "337402",
+    "name": "Kuningan"
+  },
+  {
+    "id": 3374021006,
+    "district_id": "337402",
+    "name": "Panggung Lor"
+  },
+  {
+    "id": 3374021007,
+    "district_id": "337402",
+    "name": "Panggung Kidul"
+  },
+  {
+    "id": 3374021008,
+    "district_id": "337402",
+    "name": "Tanjung Mas"
+  },
+  {
+    "id": 3374021009,
+    "district_id": "337402",
+    "name": "Dadapsari"
+  },
+  {
+    "id": 3374031001,
+    "district_id": "337403",
+    "name": "Kemijen"
+  },
+  {
+    "id": 3374031002,
+    "district_id": "337403",
+    "name": "Rejomulyo"
+  },
+  {
+    "id": 3374031003,
+    "district_id": "337403",
+    "name": "Mlatibaru"
+  },
+  {
+    "id": 3374031004,
+    "district_id": "337403",
+    "name": "Kebonagung"
+  },
+  {
+    "id": 3374031005,
+    "district_id": "337403",
+    "name": "Mlatiharjo"
+  },
+  {
+    "id": 3374031006,
+    "district_id": "337403",
+    "name": "Bugangan"
+  },
+  {
+    "id": 3374031007,
+    "district_id": "337403",
+    "name": "Sarirejo"
+  },
+  {
+    "id": 3374031008,
+    "district_id": "337403",
+    "name": "Rejosari"
+  },
+  {
+    "id": 3374031009,
+    "district_id": "337403",
+    "name": "Karangturi"
+  },
+  {
+    "id": 3374031010,
+    "district_id": "337403",
+    "name": "Karangtempel"
+  },
+  {
+    "id": 3374041001,
+    "district_id": "337404",
+    "name": "Tambakrejo"
+  },
+  {
+    "id": 3374041002,
+    "district_id": "337404",
+    "name": "Kaligawe"
+  },
+  {
+    "id": 3374041003,
+    "district_id": "337404",
+    "name": "Sawah Besar"
+  },
+  {
+    "id": 3374041004,
+    "district_id": "337404",
+    "name": "Sambirejo"
+  },
+  {
+    "id": 3374041005,
+    "district_id": "337404",
+    "name": "Siwalan"
+  },
+  {
+    "id": 3374041006,
+    "district_id": "337404",
+    "name": "Pandean Lamper"
+  },
+  {
+    "id": 3374041007,
+    "district_id": "337404",
+    "name": "Gayamsari"
+  },
+  {
+    "id": 3374051001,
+    "district_id": "337405",
+    "name": "Sembungharjo"
+  },
+  {
+    "id": 3374051002,
+    "district_id": "337405",
+    "name": "Kudu"
+  },
+  {
+    "id": 3374051003,
+    "district_id": "337405",
+    "name": "Karangroto"
+  },
+  {
+    "id": 3374051004,
+    "district_id": "337405",
+    "name": "Genuksari"
+  },
+  {
+    "id": 3374051005,
+    "district_id": "337405",
+    "name": "Banjardowo"
+  },
+  {
+    "id": 3374051006,
+    "district_id": "337405",
+    "name": "Gebangsari"
+  },
+  {
+    "id": 3374051007,
+    "district_id": "337405",
+    "name": "Trimulyo"
+  },
+  {
+    "id": 3374051008,
+    "district_id": "337405",
+    "name": "Penggaron Lor"
+  },
+  {
+    "id": 3374051009,
+    "district_id": "337405",
+    "name": "Muktiharjo Lor"
+  },
+  {
+    "id": 3374051010,
+    "district_id": "337405",
+    "name": "Bangetayu Kulon"
+  },
+  {
+    "id": 3374051011,
+    "district_id": "337405",
+    "name": "Bangetayu Wetan"
+  },
+  {
+    "id": 3374051012,
+    "district_id": "337405",
+    "name": "Terboyo Kulon"
+  },
+  {
+    "id": 3374051013,
+    "district_id": "337405",
+    "name": "Terboyo Wetan"
+  },
+  {
+    "id": 3374061001,
+    "district_id": "337406",
+    "name": "Penggaron Kidul"
+  },
+  {
+    "id": 3374061002,
+    "district_id": "337406",
+    "name": "Tlogomulyo"
+  },
+  {
+    "id": 3374061003,
+    "district_id": "337406",
+    "name": "Tlogosari Wetan"
+  },
+  {
+    "id": 3374061004,
+    "district_id": "337406",
+    "name": "Tlogosari Kulon"
+  },
+  {
+    "id": 3374061005,
+    "district_id": "337406",
+    "name": "Muktiharjo Kidul"
+  },
+  {
+    "id": 3374061006,
+    "district_id": "337406",
+    "name": "Plamongansari"
+  },
+  {
+    "id": 3374061007,
+    "district_id": "337406",
+    "name": "Gemah"
+  },
+  {
+    "id": 3374061008,
+    "district_id": "337406",
+    "name": "Pedurungan Kidul"
+  },
+  {
+    "id": 3374061009,
+    "district_id": "337406",
+    "name": "Pedurungan Lor"
+  },
+  {
+    "id": 3374061010,
+    "district_id": "337406",
+    "name": "Pedurungan Tengah"
+  },
+  {
+    "id": 3374061011,
+    "district_id": "337406",
+    "name": "Palebon"
+  },
+  {
+    "id": 3374061012,
+    "district_id": "337406",
+    "name": "Kalicari"
+  },
+  {
+    "id": 3374071001,
+    "district_id": "337407",
+    "name": "Randusari"
+  },
+  {
+    "id": 3374071002,
+    "district_id": "337407",
+    "name": "Bulustalan"
+  },
+  {
+    "id": 3374071003,
+    "district_id": "337407",
+    "name": "Barusari"
+  },
+  {
+    "id": 3374071004,
+    "district_id": "337407",
+    "name": "Mugasari"
+  },
+  {
+    "id": 3374071005,
+    "district_id": "337407",
+    "name": "Pleburan"
+  },
+  {
+    "id": 3374071006,
+    "district_id": "337407",
+    "name": "Wonodri"
+  },
+  {
+    "id": 3374071007,
+    "district_id": "337407",
+    "name": "Peterongan"
+  },
+  {
+    "id": 3374071008,
+    "district_id": "337407",
+    "name": "Lamper Lor"
+  },
+  {
+    "id": 3374071009,
+    "district_id": "337407",
+    "name": "Lamper Kidul"
+  },
+  {
+    "id": 3374071010,
+    "district_id": "337407",
+    "name": "Lamper Tengah"
+  },
+  {
+    "id": 3374081001,
+    "district_id": "337408",
+    "name": "Candi"
+  },
+  {
+    "id": 3374081002,
+    "district_id": "337408",
+    "name": "Jatingaleh"
+  },
+  {
+    "id": 3374081003,
+    "district_id": "337408",
+    "name": "Kaliwiru"
+  },
+  {
+    "id": 3374081004,
+    "district_id": "337408",
+    "name": "Jomblang"
+  },
+  {
+    "id": 3374081005,
+    "district_id": "337408",
+    "name": "Karanganyar Gunung"
+  },
+  {
+    "id": 3374081006,
+    "district_id": "337408",
+    "name": "Tegalsari"
+  },
+  {
+    "id": 3374081007,
+    "district_id": "337408",
+    "name": "Wonotinggal"
+  },
+  {
+    "id": 3374091001,
+    "district_id": "337409",
+    "name": "Karangrejo"
+  },
+  {
+    "id": 3374091002,
+    "district_id": "337409",
+    "name": "Bendan Dhuwur"
+  },
+  {
+    "id": 3374091003,
+    "district_id": "337409",
+    "name": "Bendan Ngisor"
+  },
+  {
+    "id": 3374091004,
+    "district_id": "337409",
+    "name": "Sampangan"
+  },
+  {
+    "id": 3374091005,
+    "district_id": "337409",
+    "name": "Gajahmungkur"
+  },
+  {
+    "id": 3374091006,
+    "district_id": "337409",
+    "name": "Lempongsari"
+  },
+  {
+    "id": 3374091007,
+    "district_id": "337409",
+    "name": "Petompon"
+  },
+  {
+    "id": 3374091008,
+    "district_id": "337409",
+    "name": "Bendungan"
+  },
+  {
+    "id": 3374101001,
+    "district_id": "337410",
+    "name": "Meteseh"
+  },
+  {
+    "id": 3374101002,
+    "district_id": "337410",
+    "name": "Rowosari"
+  },
+  {
+    "id": 3374101003,
+    "district_id": "337410",
+    "name": "Mangunharjo"
+  },
+  {
+    "id": 3374101004,
+    "district_id": "337410",
+    "name": "Bulusan"
+  },
+  {
+    "id": 3374101005,
+    "district_id": "337410",
+    "name": "Kramas"
+  },
+  {
+    "id": 3374101006,
+    "district_id": "337410",
+    "name": "Tembalang"
+  },
+  {
+    "id": 3374101007,
+    "district_id": "337410",
+    "name": "Jangli"
+  },
+  {
+    "id": 3374101008,
+    "district_id": "337410",
+    "name": "Tandang"
+  },
+  {
+    "id": 3374101009,
+    "district_id": "337410",
+    "name": "Kedungmundu"
+  },
+  {
+    "id": 3374101010,
+    "district_id": "337410",
+    "name": "Sendangguwo"
+  },
+  {
+    "id": 3374101011,
+    "district_id": "337410",
+    "name": "Sendangmulyo"
+  },
+  {
+    "id": 3374101012,
+    "district_id": "337410",
+    "name": "Sambiroto"
+  },
+  {
+    "id": 3374111001,
+    "district_id": "337411",
+    "name": "Pudakpayung"
+  },
+  {
+    "id": 3374111002,
+    "district_id": "337411",
+    "name": "Gedawang"
+  },
+  {
+    "id": 3374111003,
+    "district_id": "337411",
+    "name": "Jabungan"
+  },
+  {
+    "id": 3374111004,
+    "district_id": "337411",
+    "name": "Pedalangan"
+  },
+  {
+    "id": 3374111005,
+    "district_id": "337411",
+    "name": "Banyumanik"
+  },
+  {
+    "id": 3374111006,
+    "district_id": "337411",
+    "name": "Srondol Kulon"
+  },
+  {
+    "id": 3374111007,
+    "district_id": "337411",
+    "name": "Srondol Wetan"
+  },
+  {
+    "id": 3374111008,
+    "district_id": "337411",
+    "name": "Ngesrep"
+  },
+  {
+    "id": 3374111009,
+    "district_id": "337411",
+    "name": "Tinjomoyo"
+  },
+  {
+    "id": 3374111010,
+    "district_id": "337411",
+    "name": "Padangsari"
+  },
+  {
+    "id": 3374111011,
+    "district_id": "337411",
+    "name": "Sumurboto"
+  },
+  {
+    "id": 3374121001,
+    "district_id": "337412",
+    "name": "Pakintelan"
+  },
+  {
+    "id": 3374121002,
+    "district_id": "337412",
+    "name": "Mangunsari"
+  },
+  {
+    "id": 3374121003,
+    "district_id": "337412",
+    "name": "Plalangan"
+  },
+  {
+    "id": 3374121004,
+    "district_id": "337412",
+    "name": "Gunungpati"
+  },
+  {
+    "id": 3374121005,
+    "district_id": "337412",
+    "name": "Nongkosawit"
+  },
+  {
+    "id": 3374121006,
+    "district_id": "337412",
+    "name": "Pongangan"
+  },
+  {
+    "id": 3374121007,
+    "district_id": "337412",
+    "name": "Ngijo"
+  },
+  {
+    "id": 3374121008,
+    "district_id": "337412",
+    "name": "Patemon"
+  },
+  {
+    "id": 3374121009,
+    "district_id": "337412",
+    "name": "Sekaran"
+  },
+  {
+    "id": 3374121010,
+    "district_id": "337412",
+    "name": "Sukorejo"
+  },
+  {
+    "id": 3374121011,
+    "district_id": "337412",
+    "name": "Sadeng"
+  },
+  {
+    "id": 3374121012,
+    "district_id": "337412",
+    "name": "Cepoko"
+  },
+  {
+    "id": 3374121013,
+    "district_id": "337412",
+    "name": "Jatirejo"
+  },
+  {
+    "id": 3374121014,
+    "district_id": "337412",
+    "name": "Sumurrejo"
+  },
+  {
+    "id": 3374121015,
+    "district_id": "337412",
+    "name": "Kalisegoro"
+  },
+  {
+    "id": 3374121016,
+    "district_id": "337412",
+    "name": "Kandri"
+  },
+  {
+    "id": 3374131001,
+    "district_id": "337413",
+    "name": "Ngemplak Simongan"
+  },
+  {
+    "id": 3374131002,
+    "district_id": "337413",
+    "name": "Manyaran"
+  },
+  {
+    "id": 3374131003,
+    "district_id": "337413",
+    "name": "Krapyak"
+  },
+  {
+    "id": 3374131004,
+    "district_id": "337413",
+    "name": "Tambakharjo"
+  },
+  {
+    "id": 3374131005,
+    "district_id": "337413",
+    "name": "Kalibanteng Kulon"
+  },
+  {
+    "id": 3374131006,
+    "district_id": "337413",
+    "name": "Kalibanteng Kidul"
+  },
+  {
+    "id": 3374131007,
+    "district_id": "337413",
+    "name": "Gisikdrono"
+  },
+  {
+    "id": 3374131008,
+    "district_id": "337413",
+    "name": "Bongsari"
+  },
+  {
+    "id": 3374131009,
+    "district_id": "337413",
+    "name": "Bojongsalaman"
+  },
+  {
+    "id": 3374131010,
+    "district_id": "337413",
+    "name": "Salamanmloyo"
+  },
+  {
+    "id": 3374131011,
+    "district_id": "337413",
+    "name": "Cabean"
+  },
+  {
+    "id": 3374131012,
+    "district_id": "337413",
+    "name": "Karangayu"
+  },
+  {
+    "id": 3374131013,
+    "district_id": "337413",
+    "name": "Krobokan"
+  },
+  {
+    "id": 3374131014,
+    "district_id": "337413",
+    "name": "Tawangsari"
+  },
+  {
+    "id": 3374131015,
+    "district_id": "337413",
+    "name": "Tawangmas"
+  },
+  {
+    "id": 3374131016,
+    "district_id": "337413",
+    "name": "Kembangarum"
+  },
+  {
+    "id": 3374141001,
+    "district_id": "337414",
+    "name": "Cangkiran"
+  },
+  {
+    "id": 3374141002,
+    "district_id": "337414",
+    "name": "Bubakan"
+  },
+  {
+    "id": 3374141003,
+    "district_id": "337414",
+    "name": "Karangmalang"
+  },
+  {
+    "id": 3374141004,
+    "district_id": "337414",
+    "name": "Polaman"
+  },
+  {
+    "id": 3374141005,
+    "district_id": "337414",
+    "name": "Purwosari"
+  },
+  {
+    "id": 3374141006,
+    "district_id": "337414",
+    "name": "Tambangan"
+  },
+  {
+    "id": 3374141007,
+    "district_id": "337414",
+    "name": "Wonolopo"
+  },
+  {
+    "id": 3374141008,
+    "district_id": "337414",
+    "name": "Mijen"
+  },
+  {
+    "id": 3374141009,
+    "district_id": "337414",
+    "name": "Jatibarang"
+  },
+  {
+    "id": 3374141010,
+    "district_id": "337414",
+    "name": "Kedungpane"
+  },
+  {
+    "id": 3374141011,
+    "district_id": "337414",
+    "name": "Ngadirgo"
+  },
+  {
+    "id": 3374141012,
+    "district_id": "337414",
+    "name": "Wonoplumbon"
+  },
+  {
+    "id": 3374141013,
+    "district_id": "337414",
+    "name": "Jatisari"
+  },
+  {
+    "id": 3374141014,
+    "district_id": "337414",
+    "name": "Pesantren"
+  },
+  {
+    "id": 3374151001,
+    "district_id": "337415",
+    "name": "Gondoriyo"
+  },
+  {
+    "id": 3374151002,
+    "district_id": "337415",
+    "name": "Podorejo"
+  },
+  {
+    "id": 3374151003,
+    "district_id": "337415",
+    "name": "Beringin"
+  },
+  {
+    "id": 3374151004,
+    "district_id": "337415",
+    "name": "Purwoyoso"
+  },
+  {
+    "id": 3374151005,
+    "district_id": "337415",
+    "name": "Kalipancur"
+  },
+  {
+    "id": 3374151006,
+    "district_id": "337415",
+    "name": "Bambankerep"
+  },
+  {
+    "id": 3374151007,
+    "district_id": "337415",
+    "name": "Ngaliyan"
+  },
+  {
+    "id": 3374151008,
+    "district_id": "337415",
+    "name": "Tambakaji"
+  },
+  {
+    "id": 3374151009,
+    "district_id": "337415",
+    "name": "Wonosari"
+  },
+  {
+    "id": 3374151010,
+    "district_id": "337415",
+    "name": "Wates"
+  },
+  {
+    "id": 3374161001,
+    "district_id": "337416",
+    "name": "Jerakah"
+  },
+  {
+    "id": 3374161002,
+    "district_id": "337416",
+    "name": "Tugurejo"
+  },
+  {
+    "id": 3374161003,
+    "district_id": "337416",
+    "name": "Karanganyar"
+  },
+  {
+    "id": 3374161004,
+    "district_id": "337416",
+    "name": "Randugarut"
+  },
+  {
+    "id": 3374161005,
+    "district_id": "337416",
+    "name": "Mangkang Wetan"
+  },
+  {
+    "id": 3374161006,
+    "district_id": "337416",
+    "name": "Mangkang Kulon"
+  },
+  {
+    "id": 3374161007,
+    "district_id": "337416",
+    "name": "Mangunharjo"
+  }
+]

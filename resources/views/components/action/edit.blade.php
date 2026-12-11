@@ -1,0 +1,1 @@
+<a class="btn btn-sm btn-secondary align-items-center" href="{{ $action }}" data-bs-toggle="tooltip" title="Edit"><i class="fa fa-pencil-alt"></i></a>
